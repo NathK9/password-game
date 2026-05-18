@@ -1,0 +1,6 @@
+{
+  "name": "The Password Game",
+  "description": "A recreation of the infamous password game where rules become increasingly absurd.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
